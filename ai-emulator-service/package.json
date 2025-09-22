@@ -1,0 +1,22 @@
+{
+  "name": "ai-simulator-service",
+  "version": "1.0.0",
+  "description": "Server emulating an AI model API with streamed text.",
+  "module": "server.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start:dev": "bun --watch run src/server.ts",
+    "build": "bun run build && bun dist/server.js"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.3",
+    "express": "^5.1.0"
+  }
+}
