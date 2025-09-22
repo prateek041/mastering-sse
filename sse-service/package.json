@@ -1,0 +1,25 @@
+{
+  "name": "sse-service",
+  "version": "1.0.0",
+  "description": "Server acting as an SSE gateway",
+  "module": "src/server.ts",
+  "type": "module",
+  "scripts": {
+    "start:dev": "bun --watch run src/server.ts",
+    "start": "bun run build && bun dist/server.js",
+    "build": "tsc"
+  },
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
